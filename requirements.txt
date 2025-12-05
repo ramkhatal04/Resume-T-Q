@@ -1,0 +1,4 @@
+flask
+reportlab
+openai
+python-dotenv
